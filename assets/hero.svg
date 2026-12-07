@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="410" viewBox="0 0 1120 410" role="img" aria-labelledby="title desc">
+<title id="title">Figma × LLM — Universal Module</title>
+<desc id="desc">Local-first design intelligence: Extract, Map, Compare, Verify.</desc>
+<rect x="1" y="1" width="1118" height="408" rx="22" fill="#181818" stroke="#343434" stroke-width="2"/>
+<g transform="translate(88 68) scale(1.5)">
+<path d="M24 0H48V24H24a12 12 0 0 1 0-24Z" fill="#f24e1e"/>
+<path d="M48 0h12a12 12 0 0 1 0 24H48Z" fill="#ff7262"/>
+<path d="M24 24H48V48H24a12 12 0 0 1 0-24Z" fill="#a259ff"/>
+<circle cx="60" cy="36" r="12" fill="#1abcfe"/>
+<path d="M24 48H48V60A12 12 0 0 1 36 72h-1a12 12 0 0 1-11-12Z" fill="#0acf83"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="242" y="118" font-size="62" font-weight="700" fill="#fafafa">Figma × LLM</text>
+<text x="246" y="171" font-size="28" letter-spacing="7" fill="#b6b6b6">UNIVERSAL MODULE</text>
+<g fill="#272727" stroke="#474747" stroke-width="2">
+<rect x="88" y="240" width="218" height="72" rx="13"/>
+<rect x="330" y="240" width="218" height="72" rx="13"/>
+<rect x="572" y="240" width="218" height="72" rx="13"/>
+<rect x="814" y="240" width="218" height="72" rx="13"/>
+</g>
+<path d="M306 276h24M548 276h24M790 276h24" stroke="#919191" stroke-width="3"/>
+<g text-anchor="middle" font-size="25" font-weight="600" fill="#eeeeee">
+<text x="197" y="285">EXTRACT</text><text x="439" y="285">MAP</text><text x="681" y="285">COMPARE</text><text x="923" y="285">VERIFY</text>
+</g>
+<text x="560" y="358" text-anchor="middle" font-size="23" letter-spacing="1.5" fill="#b6b6b6">LOCAL-FIRST DESIGN INTELLIGENCE</text>
+</g>
+</svg>
