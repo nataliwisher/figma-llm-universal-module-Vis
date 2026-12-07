@@ -64,6 +64,7 @@ The goal is to reduce unnecessary requests, development time, and AI resource co
 - [ ] Universal web and mobile adapters
 - [ ] Integration with multiple LLM providers and AI agents
 - [ ] Designer-friendly setup
+- [ ] Standalone graphical application (GUI) for designers: connect Figma, select a project, run design fidelity checks, and review visual results without using a terminal.
 - [ ] Cross-project validation
 - [ ] Reproducible performance benchmarks
 - [ ] Public stable release
